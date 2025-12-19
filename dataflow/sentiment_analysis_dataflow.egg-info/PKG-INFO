@@ -1,0 +1,6 @@
+Metadata-Version: 2.4
+Name: sentiment-analysis-dataflow
+Version: 0.1.0
+Requires-Dist: apache-beam[gcp]==2.50.0
+Requires-Dist: google-cloud-bigquery==3.11.4
+Dynamic: requires-dist

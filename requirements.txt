@@ -1,0 +1,9 @@
+google-cloud-pubsub==2.18.4
+google-cloud-storage==2.10.0
+google-cloud-bigquery==3.11.4
+apache-beam[gcp]==2.50.0
+apache-airflow==2.7.0
+google-cloud-aiplatform==1.38.0
+pandas==2.0.3
+numpy==1.24.3
+

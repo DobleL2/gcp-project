@@ -1,0 +1,6 @@
+setup.py
+sentiment_analysis_dataflow.egg-info/PKG-INFO
+sentiment_analysis_dataflow.egg-info/SOURCES.txt
+sentiment_analysis_dataflow.egg-info/dependency_links.txt
+sentiment_analysis_dataflow.egg-info/requires.txt
+sentiment_analysis_dataflow.egg-info/top_level.txt
